@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulir Pendaftaran</title>
+</head>
+<body>
+    <h1>Formulir Peserta</h1>
+
+    <form action="#" method="POST">
+        <fieldset>
+            <legend>Data Pribadi</legend>
+            
+            <p>
+                <label>Nama Lengkap:<br>
+                <input type="text" name="nama" size="30" required></label>
+            </p>
+
+            <p>
+                <label>Jenis Kelamin:</label><br>
+                <input type="radio" id="L" name="jk" value="L"> <label for="L">Laki-laki</label>
+                <input type="radio" id="P" name="jk" value="P"> <label for="P">Perempuan</label>
+            </p>
+
+            <p>
+                <label>Hobi Utama:</label><br>
+                <input type="checkbox" name="hobi1" value="Koding"> Koding
+                <input type="checkbox" name="hobi2" value="Desain"> Desain
+            </p>
+        </fieldset>
+        
+        <br>
+        <button type="submit">Kirim Data</button>
+    </form>
+</body>
+</html>
